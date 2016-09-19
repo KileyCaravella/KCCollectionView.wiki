@@ -11,7 +11,7 @@ What is required to add to your project:
 Features
  - `numberCellsPerRow`: Int
  - `numberCellsInView`: Int
- - `equalCellsInRowsAndColumns': Bool (used instead of `numberCellsPerRow` if this is desired) 
+ - `equalCellsInRowsAndColumns`: Bool (used instead of `numberCellsPerRow` if this is desired) 
  - `cellCornerRadius`: CGFloat
  - `cellBorderWidth`: CGFloat
  - `cellBorderColor`: CGColor
