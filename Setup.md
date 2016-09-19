@@ -4,9 +4,12 @@ An easier way to work with Collection Views
 KCCollectionView does all of the hard work for you! It sets up the collection view and configures the cell for the user based on the specifications the user gives it (There are defaults if the user does not wish to enter all the information).
 
 What is required to add to your project:
-	•	in the ViewController's viewDidLayoutSubviews, add 'collectionViewName.collectionViewLayout = collectionViewName.layout' (This is to be fixed in future updates)
-	•	set the view controller as the delegate and data source of the collection view (if wish to use those features)
-	•	add cellForItemAtIndexPath and numberOfItemsInSection the the view controller (if it is the data source), and have the cell equal the collectionViewName.cellForItemAtIndexPath or collectionViewName.numberOfItemsInSection respectively. This way you can add subviews to the cell but the main layout is already done for you.
+	
+•	in the ViewController's viewDidLayoutSubviews, add `collectionViewName.collectionViewLayout = collectionViewName.layout` (This is to be fixed in future updates)
+	
+•	set the view controller as the delegate and data source of the collection view (if wish to use those features)
+	
+•	add cellForItemAtIndexPath and numberOfItemsInSection the the view controller (if it is the data source), and have the cell equal the collectionViewName.cellForItemAtIndexPath or collectionViewName.numberOfItemsInSection respectively. This way you can add subviews to the cell but the main layout is already done for you.
 
 Features
  - `numberCellsPerRow`: Int
