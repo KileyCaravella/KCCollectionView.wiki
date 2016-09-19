@@ -12,8 +12,8 @@ Features
  - `numberCellsPerRow`: Int
  - `numberCellsInView`: Int
  - `equalCellsInRowsAndColumns': Bool (used instead of `numberCellsPerRow` if this is desired) 
- - `cellCornerRadius': CGFloat
- - `cellBorderWidth': CGFloat
- - `cellBorderColor': CGColor
- - `minimumColumnSpacing': CGFloat (spacing between columns of cells)
- - `minimumRowSpacing': CGFloat (spacing between rows of cells)
+ - `cellCornerRadius`: CGFloat
+ - `cellBorderWidth`: CGFloat
+ - `cellBorderColor`: CGColor
+ - `minimumColumnSpacing`: CGFloat (spacing between columns of cells)
+ - `minimumRowSpacing`: CGFloat (spacing between rows of cells)
