@@ -9,7 +9,7 @@ What is required to add to your project:
 	
 •	set the view controller as the delegate and data source of the collection view (if wish to use those features)
 	
-•	add cellForItemAtIndexPath and numberOfItemsInSection the the view controller (if it is the data source), and have the cell equal the collectionViewName.cellForItemAtIndexPath or collectionViewName.numberOfItemsInSection respectively. This way you can add subviews to the cell but the main layout is already done for you.
+•	add cellForItemAtIndexPath and numberOfItemsInSection the the view controller (if it is the data source), and have the cell equal the `collectionViewName.cellForItemAtIndexPath` or `collectionViewName.numberOfItemsInSection` respectively. This way you can add subviews to the cell but the main layout is already done for you.
 
 Features
  - `numberCellsPerRow`: Int
