@@ -9,7 +9,7 @@ What is required to add to your project:
 	
 •	add `cellForItemAtIndexPath` and `numberOfItemsInSection` in the view controller (if it is the data source), and have the cell equal the `collectionViewName.cellForItemAtIndexPath` or `collectionViewName.numberOfItemsInSection` respectively. This way you can add subviews to the cell but the main layout is already done for you.
 
-•	If you created the KCCollectionView programmatically, after you change the variables to be what you want, run 'collectionViewName.resetLayout()' so it updates properly
+•	If you created the KCCollectionView programmatically, after you change the variables to be what you want, run `collectionViewName.resetLayout()` so it updates properly
 
 Features
  - `numberCellsPerRow`: Int
